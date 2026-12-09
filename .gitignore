@@ -1,0 +1,12 @@
+﻿venv/
+.venv/
+__pycache__/
+*.py[cod]
+*.log
+*.zip
+.streamlit/secrets.toml
+data/
+imagenes/
+pruebas/
+respaldo_footix/
+modelo/*anterior*
